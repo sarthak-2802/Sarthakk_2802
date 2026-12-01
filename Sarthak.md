@@ -43,5 +43,5 @@ My data structures and algorithms practice in Java.
 
 ## Contact
 
-- LinkedIn: [your LinkedIn URL]
-- Email: [your email address]
+
+- Email: sarthakchhabra2802@gmail.com
